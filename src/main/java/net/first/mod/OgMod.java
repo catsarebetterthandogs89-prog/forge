@@ -32,7 +32,7 @@ import org.slf4j.Logger;
 // The value here should match an entry in the META-INF/mods.toml file
 @Mod(OgMod.MOD_ID)
 public class OgMod {
-// very important
+
     // Define mod id in a common place for everything to reference
     public static final String MOD_ID = "ogmod";
     // Directly reference a slf4j logger
